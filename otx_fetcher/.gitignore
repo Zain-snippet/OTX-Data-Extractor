@@ -1,0 +1,9 @@
+# secrets / API keys
+otx_config.json
+
+# extracted data (regenerate anytime)
+initial_output/
+otx_output/
+*.tmp
+
+__pycache__/
